@@ -5,3 +5,14 @@ venv/
 *.crx
 *.pem
 *.zip
+
+# Additional local configuration
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.log
+.DS_Store
+# Private contact exports
+/exports/
+/local-data/
